@@ -1,0 +1,5 @@
+Ana 4 9 7
+Carlos 10 6 8
+Lucia 9 9 10
+Pedro 6 8 5
+Juan 8 7 9
